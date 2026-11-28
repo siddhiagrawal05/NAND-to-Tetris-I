@@ -1,0 +1,11 @@
+(LOOP)
+@24576
+D=M
+@LOOP
+D;JEQ
+@0
+M=D
+@16384
+M=D
+@LOOP
+0;JMP

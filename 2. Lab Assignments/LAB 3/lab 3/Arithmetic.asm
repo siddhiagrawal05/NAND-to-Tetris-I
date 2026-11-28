@@ -1,0 +1,12 @@
+@9
+D=A
+@5
+D=D+A
+@0
+M=D
+D=D+M
+@1
+M=D
+(END)
+@END
+0;JMP
